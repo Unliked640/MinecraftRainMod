@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "rainmod",
+  "version": "${version}",
+  "name": "Minecraft Rain Mod",
+  "description": "Client-side advanced rain rendering, directional sound, and immersion for multiplayer-safe Fabric.",
+  "authors": [
+    "Unliked640"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.gando.rainmod.RainModClient"
+    ]
+  },
+  "mixins": [
+    "rainmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "fabric-api": "*"
+  }
+}
+

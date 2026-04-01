@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.gando.rainmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.llamalad7.mixinextras.MixinExtrasPlugin",
+  "client": [
+    "FogRendererRainFogMixin",
+    "WeatherRenderingRainOverrideMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+

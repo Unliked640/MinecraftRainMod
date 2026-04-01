@@ -1,0 +1,17 @@
+{
+  "enableParticles": true,
+  "enableSound": true,
+  "enableFog": true,
+  "intensity": 1.0,
+  "baseParticlesPerTick": 18,
+  "maxParticlesPerTick": 90,
+  "particleScale": 0.55,
+  "windStrength": 1.0,
+  "windSpeed": 0.55,
+  "fogStrength": 0.22,
+  "soundVolume": 1.0,
+  "soundRefreshTicks": 40,
+  "openPitch": 1.0,
+  "coveredPitch": 0.86,
+  "coveredVolumeMultiplier": 0.55
+}
